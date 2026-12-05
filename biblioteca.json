@@ -1,0 +1,35 @@
+{
+  "versao": "1.0.0",
+  "descricao": "Catálogo central de referências, assets e vídeos prontos do projeto.",
+  "convencao_codigos": {
+    "referencias": "REF-001",
+    "personagens": "PER-001",
+    "cenarios": "CEN-001",
+    "expressoes": "EXP-001",
+    "objetos": "OBJ-001",
+    "videos_prontos": "VID-001"
+  },
+  "modelo_elemento": {
+    "codigo": "PER-001",
+    "nome": "Nome do elemento",
+    "arquivo": "assets/personagens/exemplo.png",
+    "descricao_visual": "Descrição detalhada da aparência, estilo, proporções, iluminação e traços marcantes.",
+    "paleta_cores": [
+      {
+        "nome": "Cor principal",
+        "hex": "#000000",
+        "uso": "Onde a cor é aplicada"
+      }
+    ],
+    "tags": [],
+    "observacoes": ""
+  },
+  "referencias": [],
+  "assets": {
+    "personagens": [],
+    "cenarios": [],
+    "expressoes": [],
+    "objetos": []
+  },
+  "videos_prontos": []
+}
